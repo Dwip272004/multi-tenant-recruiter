@@ -1,0 +1,17 @@
+{
+  "name": "multi-tenant-recruiter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-user LinkedIn Recruiter workspace powered by Unipile",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "UNIPILE_MOCK=1 node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

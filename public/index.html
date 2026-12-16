@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recruiter Workspace</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header id="topbar" hidden>
+    <div class="brand"><span class="logo">in</span> <span id="ws-name">Recruiter Workspace</span></div>
+    <nav id="nav">
+      <a href="#/search" data-route="search">Search</a>
+      <a href="#/candidates" data-route="candidates">Candidates</a>
+      <a href="#/templates" data-route="templates">Templates</a>
+      <a href="#/team" data-route="team">Team</a>
+      <a href="#/activity" data-route="activity">Activity</a>
+      <a href="#/settings" data-route="settings">Settings</a>
+      <a href="#/platform" data-route="platform" id="nav-platform" hidden>Platform</a>
+    </nav>
+    <div class="me"><span id="me-name"></span> <button id="logout" class="ghost">Sign out</button></div>
+  </header>
+  <div id="banner" hidden></div>
+  <main id="view"></main>
+  <div id="toast" hidden></div>
+  <dialog id="modal"><div id="modal-body"></div></dialog>
+  <script src="/app.js"></script>
+</body>
+</html>
